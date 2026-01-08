@@ -78,7 +78,6 @@ public class UserTest {
         Assert.assertEquals(responseAfterUpdate.path("firstName"),user.getFirstName());
         Assert.assertEquals(responseAfterUpdate.path("lastName"),user.getLastName());
         Assert.assertEquals(responseAfterUpdate.path("email"),user.getEmail());
-
     }
 
     @Test(priority = 4)
